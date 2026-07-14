@@ -1,0 +1,366 @@
+[0m19:32:48.333418 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 19:32:48.631110 | bedc9a6d-f657-4aed-a7d3-75ff874b4db3 ==============================
+[0m19:32:48.631110 [info ] [MainThread]: Running with dbt=1.11.12
+[0m19:32:48.632957 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m19:33:56.798797 [debug] [MainThread]: Starter project path: C:\dbtproject\.venv\Lib\site-packages\dbt\include\starter_project
+[0m19:33:56.833091 [info ] [MainThread]: 
+Your new dbt project "akz_dbt_dev" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:33:56.834198 [info ] [MainThread]: Setting up your profile.
+[0m19:34:41.201451 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m19:34:41.202557 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m19:34:41.203129 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m19:44:20.869881 [info ] [MainThread]: Profile akz_dbt_dev written to C:\Users\aksha\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m19:44:20.986165 [debug] [MainThread]: Command `dbt init` succeeded at 19:44:20.982138 after 692.73 seconds
+[0m19:44:21.000962 [debug] [MainThread]: Flushing usage events
+[0m19:45:15.266728 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 19:45:15.567015 | 0aed5158-64bb-416a-8d17-2505747574e3 ==============================
+[0m19:45:15.567015 [info ] [MainThread]: Running with dbt=1.11.12
+[0m19:45:15.568640 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m19:45:15.620591 [info ] [MainThread]: dbt version: 1.11.12
+[0m19:45:15.621484 [info ] [MainThread]: python version: 3.13.12
+[0m19:45:15.622150 [info ] [MainThread]: python path: C:\dbtproject\.venv\Scripts\python.exe
+[0m19:45:15.622836 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m19:45:17.266282 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m19:45:17.267837 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m19:45:17.268322 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m19:45:18.763278 [info ] [MainThread]: Using profiles dir at C:\Users\aksha\.dbt
+[0m19:45:18.764382 [info ] [MainThread]: Using profiles.yml file at C:\Users\aksha\.dbt\profiles.yml
+[0m19:45:18.765517 [info ] [MainThread]: Using dbt_project.yml file at C:\dbtproject\dbt_project.yml
+[0m19:45:18.766365 [info ] [MainThread]: adapter type: databricks
+[0m19:45:18.766963 [info ] [MainThread]: adapter version: 1.10.9
+[0m19:45:18.767606 [info ] [MainThread]: Configuration:
+[0m19:45:18.768251 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m19:45:18.768825 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m19:45:18.769531 [info ] [MainThread]: Required dependencies:
+[0m19:45:18.770259 [debug] [MainThread]: Executing "git --help"
+[0m19:45:18.864353 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:45:18.865142 [debug] [MainThread]: STDERR: "b''"
+[0m19:45:18.865892 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:45:18.867134 [info ] [MainThread]: Connection:
+[0m19:45:18.867918 [info ] [MainThread]:   host: dbc-64799550-da29.cloud.databricks.com
+[0m19:45:18.868559 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/ed0a832527851c4b
+[0m19:45:18.869215 [info ] [MainThread]:   catalog: dbt_t_dev
+[0m19:45:18.869792 [info ] [MainThread]:   schema: default
+[0m19:45:18.870757 [info ] [MainThread]: Registered adapter: databricks=1.10.9
+[0m19:45:20.201184 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m19:45:20.202198 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m19:45:20.202695 [debug] [MainThread]: Using databricks connection "debug"
+[0m19:45:20.203064 [debug] [MainThread]: On debug: select 1 as id
+[0m19:45:20.203391 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:45:20.926436 [error] [MainThread]: databricks-sql-connector adapter: ThriftBackend.attempt_request: Exception: %s
+[0m19:45:20.951317 [error] [MainThread]: Databricks adapter: Connection(session-id=Unknown) - Exception while trying to create connection: Error during request to server: : Provided access token does not have required scopes: sql. 
+Error properties: attempt=1/30, bounded-retry-delay=None, elapsed-seconds=0.6191833019256592/900.0, error-message=: Provided access token does not have required scopes: sql, http-code=403, method=OpenSession, no-retry-reason=non-retryable error, original-exception=, query-id=None, session-id=None
+[0m19:45:20.953691 [debug] [MainThread]: Databricks adapter: Exception while trying to execute query
+select 1 as id
+: Database Error
+  Error during request to server: : Provided access token does not have required scopes: sql. 
+[0m19:45:20.954532 [debug] [MainThread]: On debug: No close available on handle
+[0m19:45:20.955019 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m19:45:20.955741 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m19:45:20.956476 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\dbtproject\dbt_project.yml> not found
+
+[0m19:45:20.957128 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  Database Error
+    Error during request to server: : Provided access token does not have required scopes: sql. 
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m19:45:20.958897 [debug] [MainThread]: Command `dbt debug` failed at 19:45:20.958685 after 5.78 seconds
+[0m19:45:20.959532 [debug] [MainThread]: Flushing usage events
+[0m19:47:00.261544 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 19:47:00.487577 | 056e7b5b-a806-461a-abc4-845d0c8bff6d ==============================
+[0m19:47:00.487577 [info ] [MainThread]: Running with dbt=1.11.12
+[0m19:47:00.489545 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m19:47:17.523599 [info ] [MainThread]: A project called akz_dbt_dev already exists here.
+[0m19:47:17.525591 [debug] [MainThread]: Command `dbt init` succeeded at 19:47:17.525331 after 17.36 seconds
+[0m19:47:17.526188 [debug] [MainThread]: Flushing usage events
+[0m19:47:29.490632 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 19:47:29.628447 | 347e6af1-4590-4562-b45b-26cce1b99134 ==============================
+[0m19:47:29.628447 [info ] [MainThread]: Running with dbt=1.11.12
+[0m19:47:29.630764 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m19:47:37.409949 [debug] [MainThread]: Starter project path: C:\dbtproject\.venv\Lib\site-packages\dbt\include\starter_project
+[0m19:47:37.449268 [info ] [MainThread]: 
+Your new dbt project "dbt_t_dev1" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:47:37.450560 [info ] [MainThread]: Setting up your profile.
+[0m19:47:44.029193 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m19:47:44.029982 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m19:47:44.030392 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m19:51:44.223635 [info ] [MainThread]: Profile dbt_t_dev1 written to C:\Users\aksha\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m19:51:44.430811 [debug] [MainThread]: Command `dbt init` succeeded at 19:51:44.426534 after 255.03 seconds
+[0m19:51:44.450395 [debug] [MainThread]: Flushing usage events
+[0m19:51:55.984247 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 19:51:56.219367 | 7b944998-41d8-4417-aa96-82e2f49915a1 ==============================
+[0m19:51:56.219367 [info ] [MainThread]: Running with dbt=1.11.12
+[0m19:51:56.220499 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m19:51:56.256133 [info ] [MainThread]: dbt version: 1.11.12
+[0m19:51:56.257170 [info ] [MainThread]: python version: 3.13.12
+[0m19:51:56.257925 [info ] [MainThread]: python path: C:\dbtproject\.venv\Scripts\python.exe
+[0m19:51:56.258471 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m19:51:57.697444 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m19:51:57.698298 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m19:51:57.698804 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m19:51:59.007266 [info ] [MainThread]: Using profiles dir at C:\Users\aksha\.dbt
+[0m19:51:59.008414 [info ] [MainThread]: Using profiles.yml file at C:\Users\aksha\.dbt\profiles.yml
+[0m19:51:59.009131 [info ] [MainThread]: Using dbt_project.yml file at C:\dbtproject\dbt_project.yml
+[0m19:51:59.009957 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m19:51:59.011691 [debug] [MainThread]: Command `dbt debug` failed at 19:51:59.011478 after 3.14 seconds
+[0m19:51:59.012300 [debug] [MainThread]: Flushing usage events
+[0m19:52:23.703847 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 19:52:23.889346 | 93cb8682-5e16-4aa5-bf6f-897c00dc34a6 ==============================
+[0m19:52:23.889346 [info ] [MainThread]: Running with dbt=1.11.12
+[0m19:52:23.891237 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m19:52:23.913582 [info ] [MainThread]: dbt version: 1.11.12
+[0m19:52:23.914443 [info ] [MainThread]: python version: 3.13.12
+[0m19:52:23.915481 [info ] [MainThread]: python path: C:\dbtproject\.venv\Scripts\python.exe
+[0m19:52:23.916390 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m19:52:25.316247 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m19:52:25.317535 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m19:52:25.319037 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m19:52:26.177562 [info ] [MainThread]: Using profiles dir at C:\Users\aksha\.dbt
+[0m19:52:26.178509 [info ] [MainThread]: Using profiles.yml file at C:\Users\aksha\.dbt\profiles.yml
+[0m19:52:26.179133 [info ] [MainThread]: Using dbt_project.yml file at C:\dbtproject\dbt_project.yml
+[0m19:52:26.179910 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m19:52:26.181621 [debug] [MainThread]: Command `dbt debug` failed at 19:52:26.181229 after 2.56 seconds
+[0m19:52:26.182159 [debug] [MainThread]: Flushing usage events
+[0m19:53:04.383526 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 19:53:04.576310 | df5e788c-900c-482f-92fe-fb8bd8dae5fa ==============================
+[0m19:53:04.576310 [info ] [MainThread]: Running with dbt=1.11.12
+[0m19:53:04.577433 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m19:53:04.596901 [info ] [MainThread]: dbt version: 1.11.12
+[0m19:53:04.597828 [info ] [MainThread]: python version: 3.13.12
+[0m19:53:04.598691 [info ] [MainThread]: python path: C:\dbtproject\.venv\Scripts\python.exe
+[0m19:53:04.599478 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m19:53:05.900894 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m19:53:05.901601 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m19:53:05.901986 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m19:53:06.680072 [info ] [MainThread]: Using profiles dir at C:\Users\aksha\.dbt
+[0m19:53:06.681147 [info ] [MainThread]: Using profiles.yml file at C:\Users\aksha\.dbt\profiles.yml
+[0m19:53:06.681984 [info ] [MainThread]: Using dbt_project.yml file at C:\dbtproject\dbt_project.yml
+[0m19:53:06.682720 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m19:53:06.684171 [debug] [MainThread]: Command `dbt debug` failed at 19:53:06.684004 after 2.43 seconds
+[0m19:53:06.684578 [debug] [MainThread]: Flushing usage events
+[0m20:01:09.754000 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 20:01:09.946533 | 27eb99f7-4819-48d1-a33f-0b0d6c23460d ==============================
+[0m20:01:09.946533 [info ] [MainThread]: Running with dbt=1.11.12
+[0m20:01:09.948934 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:01:09.981865 [info ] [MainThread]: dbt version: 1.11.12
+[0m20:01:09.983055 [info ] [MainThread]: python version: 3.13.12
+[0m20:01:09.983837 [info ] [MainThread]: python path: C:\dbtproject\.venv\Scripts\python.exe
+[0m20:01:09.984484 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m20:01:11.447238 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m20:01:11.448091 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m20:01:11.448734 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m20:01:12.334157 [info ] [MainThread]: Using profiles dir at C:\Users\aksha\.dbt
+[0m20:01:12.335491 [info ] [MainThread]: Using profiles.yml file at C:\Users\aksha\.dbt\profiles.yml
+[0m20:01:12.336447 [info ] [MainThread]: Using dbt_project.yml file at C:\dbtproject\dbt_project.yml
+[0m20:01:12.337381 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m20:01:12.339323 [debug] [MainThread]: Command `dbt debug` failed at 20:01:12.339093 after 2.66 seconds
+[0m20:01:12.339985 [debug] [MainThread]: Flushing usage events
+[0m20:06:41.374219 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 20:06:41.644489 | ef89322e-2d3a-49fa-842f-cde6249d6eb8 ==============================
+[0m20:06:41.644489 [info ] [MainThread]: Running with dbt=1.11.12
+[0m20:06:41.645639 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:06:53.301593 [debug] [MainThread]: Starter project path: C:\dbtproject\.venv\Lib\site-packages\dbt\include\starter_project
+[0m20:06:53.339445 [info ] [MainThread]: 
+Your new dbt project "dbt_dev1" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m20:06:53.340818 [info ] [MainThread]: Setting up your profile.
+[0m20:06:57.589243 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m20:06:57.589950 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m20:06:57.590354 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m20:08:55.619560 [info ] [MainThread]: Profile dbt_dev1 written to C:\Users\aksha\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m20:08:55.648803 [debug] [MainThread]: Command `dbt init` succeeded at 20:08:55.646925 after 134.37 seconds
+[0m20:08:55.653402 [debug] [MainThread]: Flushing usage events
+[0m20:09:12.247699 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 20:09:12.489398 | 27f17c9e-896b-48ae-9d7c-4fc2d8c854e5 ==============================
+[0m20:09:12.489398 [info ] [MainThread]: Running with dbt=1.11.12
+[0m20:09:12.491229 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:09:12.523020 [info ] [MainThread]: dbt version: 1.11.12
+[0m20:09:12.524017 [info ] [MainThread]: python version: 3.13.12
+[0m20:09:12.524852 [info ] [MainThread]: python path: C:\dbtproject\.venv\Scripts\python.exe
+[0m20:09:12.525529 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m20:09:13.959388 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m20:09:13.960183 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m20:09:13.960599 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m20:09:15.125397 [info ] [MainThread]: Using profiles dir at C:\Users\aksha\.dbt
+[0m20:09:15.126495 [info ] [MainThread]: Using profiles.yml file at C:\Users\aksha\.dbt\profiles.yml
+[0m20:09:15.127236 [info ] [MainThread]: Using dbt_project.yml file at C:\dbtproject\dbt_project.yml
+[0m20:09:15.128147 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m20:09:15.129999 [debug] [MainThread]: Command `dbt debug` failed at 20:09:15.129768 after 2.96 seconds
+[0m20:09:15.130621 [debug] [MainThread]: Flushing usage events
+[0m21:05:57.946432 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 21:05:58.234692 | cfec9782-99d1-489e-b30f-050037e6342c ==============================
+[0m21:05:58.234692 [info ] [MainThread]: Running with dbt=1.11.12
+[0m21:05:58.235419 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:05:58.258637 [info ] [MainThread]: dbt version: 1.11.12
+[0m21:05:58.259237 [info ] [MainThread]: python version: 3.13.12
+[0m21:05:58.259628 [info ] [MainThread]: python path: C:\dbtproject\.venv\Scripts\python.exe
+[0m21:05:58.260049 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:05:59.362224 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m21:05:59.362953 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m21:05:59.363332 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m21:06:00.399745 [info ] [MainThread]: Using profiles dir at C:\Users\aksha\.dbt
+[0m21:06:00.400994 [info ] [MainThread]: Using profiles.yml file at C:\Users\aksha\.dbt\profiles.yml
+[0m21:06:00.401602 [info ] [MainThread]: Using dbt_project.yml file at C:\dbtproject\dbt_project.yml
+[0m21:06:00.402050 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m21:06:00.403260 [debug] [MainThread]: Command `dbt debug` failed at 21:06:00.403100 after 2.51 seconds
+[0m21:06:00.403649 [debug] [MainThread]: Flushing usage events
+[0m18:39:57.718229 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 18:39:57.904279 | c9b6bb0a-f382-4066-af8f-e232cf4f3d65 ==============================
+[0m18:39:57.904279 [info ] [MainThread]: Running with dbt=1.11.12
+[0m18:39:57.906267 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:39:57.945405 [info ] [MainThread]: dbt version: 1.11.12
+[0m18:39:57.946462 [info ] [MainThread]: python version: 3.13.12
+[0m18:39:57.947161 [info ] [MainThread]: python path: C:\dbtproject\.venv\Scripts\python.exe
+[0m18:39:57.947845 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m18:39:59.471445 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m18:39:59.472226 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m18:39:59.472762 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m18:40:00.835478 [info ] [MainThread]: Using profiles dir at C:\Users\aksha\.dbt
+[0m18:40:00.836538 [info ] [MainThread]: Using profiles.yml file at C:\Users\aksha\.dbt\profiles.yml
+[0m18:40:00.837416 [info ] [MainThread]: Using dbt_project.yml file at C:\dbtproject\dbt_project.yml
+[0m18:40:00.838307 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m18:40:00.840539 [debug] [MainThread]: Command `dbt debug` failed at 18:40:00.840312 after 3.21 seconds
+[0m18:40:00.841135 [debug] [MainThread]: Flushing usage events
+[0m20:07:46.041404 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 20:07:46.166804 | 750cdb96-8b55-4e0e-90e1-bd5bcee47f6a ==============================
+[0m20:07:46.166804 [info ] [MainThread]: Running with dbt=1.11.12
+[0m20:07:46.167908 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'invocation_command': 'dbt parse', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:07:46.168397 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\dbtproject\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m20:07:46.169678 [debug] [MainThread]: Command `dbt parse` failed at 20:07:46.169439 after 0.18 seconds
+[0m20:07:46.170443 [debug] [MainThread]: Flushing usage events
+[0m14:14:23.115254 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 14:14:23.258499 | ec01bf5f-e8a7-40c6-8218-806dcef36dc0 ==============================
+[0m14:14:23.258499 [info ] [MainThread]: Running with dbt=1.11.12
+[0m14:14:23.260582 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:14:23.283885 [info ] [MainThread]: dbt version: 1.11.12
+[0m14:14:23.284904 [info ] [MainThread]: python version: 3.13.12
+[0m14:14:23.285607 [info ] [MainThread]: python path: C:\dbtproject\.venv\Scripts\python.exe
+[0m14:14:23.286441 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m14:14:24.545186 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m14:14:24.545901 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m14:14:24.546319 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m14:14:25.305632 [info ] [MainThread]: Using profiles dir at C:\Users\aksha\.dbt
+[0m14:14:25.306663 [info ] [MainThread]: Using profiles.yml file at C:\Users\aksha\.dbt\profiles.yml
+[0m14:14:25.307480 [info ] [MainThread]: Using dbt_project.yml file at C:\dbtproject\dbt_project.yml
+[0m14:14:25.308328 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m14:14:25.310223 [debug] [MainThread]: Command `dbt debug` failed at 14:14:25.310052 after 2.29 seconds
+[0m14:14:25.310652 [debug] [MainThread]: Flushing usage events
+[0m14:15:32.215837 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 14:15:32.332367 | 125dcb88-535d-4085-8c9b-af34c8bdb454 ==============================
+[0m14:15:32.332367 [info ] [MainThread]: Running with dbt=1.11.12
+[0m14:15:32.334089 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\aksha\\.dbt', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:15:32.358014 [info ] [MainThread]: dbt version: 1.11.12
+[0m14:15:32.358982 [info ] [MainThread]: python version: 3.13.12
+[0m14:15:32.359663 [info ] [MainThread]: python path: C:\dbtproject\.venv\Scripts\python.exe
+[0m14:15:32.360377 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m14:15:33.618652 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m14:15:33.619347 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m14:15:33.619748 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m14:15:34.460845 [info ] [MainThread]: Using profiles dir at C:\Users\aksha\.dbt
+[0m14:15:34.461874 [info ] [MainThread]: Using profiles.yml file at C:\Users\aksha\.dbt\profiles.yml
+[0m14:15:34.462968 [info ] [MainThread]: Using dbt_project.yml file at C:\dbtproject\dbt_project.yml
+[0m14:15:34.463859 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m14:15:34.465610 [debug] [MainThread]: Command `dbt debug` failed at 14:15:34.465406 after 2.32 seconds
+[0m14:15:34.466165 [debug] [MainThread]: Flushing usage events

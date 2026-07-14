@@ -1,0 +1,22 @@
+version: 2
+
+sources:
+  - name: source
+    database: dbt_t_dev
+    schema: source
+    config:
+      enabled: true
+
+    tables:
+      - name: fact_sales
+      - name: dim_customer
+      - name: dim_date
+      - name: dim_product
+      - name: dim_store
+      - name: fact_returns
+      - name: items
+
+      # Disabled table example
+      - name: ignore_this_one
+        config:
+          enabled: false

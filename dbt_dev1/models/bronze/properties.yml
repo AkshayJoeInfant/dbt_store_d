@@ -1,0 +1,43 @@
+version: 2
+
+models:
+  - name: bronze_date
+    description: "date as view ."
+    
+    # Model-level configurations
+    config:
+      materialized: view
+      
+  - name: bronze_product
+    description: "date as view ."
+    
+    # Model-level configurations
+    config:
+      materialized: view
+  - name: bronze_sales
+    columns:
+      - name: sales_id
+        data_tests:
+          - unique
+          - not_null
+      - name: store_sk
+        data_tests:
+          - not_null
+      - name: gross_amount
+        data_tests:
+          - generic_non_negative
+  - name: bronze_store
+    columns:
+      - name: country
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:  ['USA','Mexico','Canada']
+              config:
+                severity: warn
+
+
+
+
+
+    
